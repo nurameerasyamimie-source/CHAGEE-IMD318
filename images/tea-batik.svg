@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260" height="260" viewBox="0 0 260 260" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+ <g id="leaf" stroke="#24476a" stroke-width="1.2">
+  <path d="M0 0Q-16-17 0-44Q17-17 0 0Z" fill="#24476a" fill-opacity=".16"/>
+  <path d="M0 0V-36M0-8L-6-16M0-15L-6-23M0-22L-4-28M0-10L6-18M0-17L6-25M0-24L4-30"/>
+ </g>
+ <g id="bud" stroke="#996823">
+  <path d="M0-10C-25-29-6-34 0-43C6-34 25-29 0-10Z" fill="#b69a61" fill-opacity=".17" stroke-width="1.5"/>
+  <path d="M0-14Q-9-22 0-32Q9-22 0-14Z"/>
+  <circle cy="-49" r="1.6" fill="#996823"/>
+ </g>
+ <g id="quarter">
+  <use xlink:href="#bud"/>
+  <use xlink:href="#leaf" transform="rotate(45) translate(0 -15)"/>
+  <path stroke="#24476a" d="M10-45Q18-66 35-65Q66-63 65-35Q64-18 45-10M18-41Q27-56 40-51Q58-44 51-28Q48-21 41-18" stroke-dasharray="2 4"/>
+  <path stroke="#996823" stroke-width="1.5" d="M55-63l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+ </g>
+ <g id="bloom">
+  <use xlink:href="#quarter"/><use xlink:href="#quarter" transform="rotate(90)"/><use xlink:href="#quarter" transform="rotate(180)"/><use xlink:href="#quarter" transform="rotate(270)"/>
+  <circle r="8" stroke="#996823" stroke-width="2"/><circle r="4" fill="#996823"/>
+ </g>
+</defs>
+<use xlink:href="#bloom" x="65" y="65"/><use xlink:href="#bloom" x="195" y="195"/>
+<g transform="translate(195 65) rotate(45)">
+ <use xlink:href="#leaf" transform="translate(0 13) scale(1.3)"/><use xlink:href="#leaf" transform="translate(0 22) rotate(52)"/><use xlink:href="#leaf" transform="translate(0 22) rotate(-52)"/>
+ <path d="M0 12Q1 31-6 43" stroke="#24476a" stroke-width="2"/>
+</g>
+<g transform="translate(65 195) rotate(-45)">
+ <use xlink:href="#leaf" transform="translate(0 13) scale(1.3)"/><use xlink:href="#leaf" transform="translate(0 22) rotate(52)"/><use xlink:href="#leaf" transform="translate(0 22) rotate(-52)"/>
+ <path d="M0 12Q1 31-6 43" stroke="#24476a" stroke-width="2"/>
+</g>
+</svg>

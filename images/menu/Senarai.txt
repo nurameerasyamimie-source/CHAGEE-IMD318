@@ -1,0 +1,25 @@
+Simpan gambar di dalam images/menu. Gunakan nombor dua digit dan sambungan huruf kecil .jpg, .png, .webp atau .jpeg mengikut format sebenar gambar.
+
+01.jpg  -  BO·YA Jasmine Green Milk Tea
+02.jpg  -  White Peach Oolong Milk Tea
+03.jpg  -  Da Hong Pao Milk Tea
+04.jpg  -  Tie Guan Yin Milk Tea
+05.jpg  -  Osmanthus Oolong Milk Tea
+06.jpg  -  Camellia Oolong Milk Tea
+07.jpg  -  Yunnan Puer Milk Tea
+08.jpg  -  Hojicha Genmai Milk Tea
+09.jpg  -  Lapsang Souchong Black Milk Tea
+10.jpg  -  Ceylon Black Milk Tea
+11.jpg  -  Tie Guan Yin Tea
+12.jpg  -  Da Hong Pao Tea
+13.jpg  -  Camellia Oolong Pure Tea
+14.jpg  -  Gardenia Green Tea
+15.jpg  -  Jasmine Peach Tea
+16.jpg  -  Grapefruit Jasmine Tea
+17.jpg  -  Jasmine Lemon Tea
+18.jpg  -  Yuzu Tie Guan Yin Tea
+19.jpg  -  Watermelon Jasmine Tea
+20.jpg  -  Signature Matcha Latte
+21.jpg  -  Tea'ramisu Da Hong Pao Milk Tea
+22.jpg  -  Coff-Tea Jasmine Green Pure
+23.jpg  -  Coffee Cloud Hojicha Milk Tea
