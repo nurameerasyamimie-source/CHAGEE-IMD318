@@ -1,0 +1,50 @@
+/* CHAGEE tea gallery */
+#main .wrap {max-width:1200px}
+#main .tabs {gap:.55rem;margin:1.25rem 0 2rem}
+.tabs button {font-size:.9rem;min-height:42px;transition:background .2s,color .2s}
+.tabs button[aria-pressed=false]:hover {background:#f5ead2}
+.tabs + .cols {grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.drink {
+  --accent:#173958;
+  background:linear-gradient(#fffaf0,#fff 90%);padding:0 0 1.45rem;
+  border:1px solid #e3d7bd;border-radius:18px;overflow:hidden;
+  box-shadow:0 5px 16px #142e4810;min-width:0;
+}
+.drink:not([hidden]) {display:flex;flex-direction:column;align-items:center}
+.drink[hidden],.drink .zh:empty {display:none}
+.drink[data-s=brew] {--accent:#315647}
+.drink[data-s=fruit] {--accent:#8a4143}
+.drink[data-s=special] {--accent:#495e3a}
+.drink[data-s=coffee] {--accent:#654437}
+.tea-frame {
+  width:100%;aspect-ratio:1.52;display:grid;place-items:center;
+  position:relative;overflow:hidden;isolation:isolate;
+  background:radial-gradient(ellipse at 50% 40%,#fffdf9,#efe3cc);
+  border-bottom:2px solid #c7a563;
+}
+.tea-frame::before {content:"";position:absolute;inset:0;background:url("../images/tea-batik.svg") center/185px;opacity:.095;z-index:-1}
+.tea-frame .mcup {margin:12px 0 0;box-shadow:0 14px 18px -9px #14304a55}
+.tea-frame img {position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;transition:transform .5s ease}
+.tea-frame .scene {object-fit:cover}
+.tea-frame .product {padding:0 0 12px}
+.drink .tag {
+  order:1;position:relative;margin:-16px auto 0;max-width:94%;
+  display:flex;align-items:center;gap:.65rem;min-height:32px;
+  padding:.36rem .95rem;background:var(--accent);border:1px solid #d7b979;
+  color:white;font-size:.68rem;letter-spacing:.115em;font-weight:700;
+  text-transform:uppercase;line-height:1.4;box-shadow:0 2px 5px #142e481a;
+}
+.drink .tag::before,.drink .tag::after {content:"";width:5px;height:5px;background:#edcf94;transform:rotate(45deg);flex:none}
+.drink h3 {order:2;margin:1rem 0 0;padding:0 1.2rem;font-size:clamp(1.25rem,1.65vw,1.45rem);color:#183956;line-height:1.18;text-wrap:balance;overflow-wrap:anywhere}
+.drink .zh {order:3;margin:.55rem 0 0;display:flex;align-items:center;gap:.7rem;color:#88423b;letter-spacing:.14em;font:1rem/1.4 Georgia,serif}
+.drink .zh::before,.drink .zh::after {content:"";width:28px;height:1px;background:#cdb37b}
+.drink p:last-child {order:4;margin:.8rem 0 0;padding:0 1.3rem;font-size:.94rem;line-height:1.55;color:#415263;text-wrap:pretty}
+.hc .drink {background:white}
+.hc .tag {border-color:black}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+ .drink:hover .scene {transform:scale(1.035)}
+ .drink:hover {box-shadow:0 12px 28px #142e481a}
+}
+@media (max-width:940px) {.tabs + .cols {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px) {.tabs + .cols {grid-template-columns:minmax(0,1fr);max-width:420px;margin:auto}.tabs button{font-size:.84rem;padding:.4rem .8rem}}
+@media (prefers-reduced-motion:reduce) {.drink:hover {transform:none}.drink,.tea-frame img {transition:none}}
